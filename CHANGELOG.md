@@ -123,4 +123,4 @@ AI grep 最適化 Phase 2 のリリース。
 
 ## [1.0.1]
 
-- 前バージョンまでの履歴は [git log](https://github.com/rasshii/textlint-rule-preset-ja-aifirst/commits/main) を参照
+- 前バージョンまでの履歴は [git log](https://github.com/rashi1104/textlint-rule-preset-ja-aifirst/commits/main) を参照

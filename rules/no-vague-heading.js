@@ -3,7 +3,7 @@
 // (見出しは AI が文書内検索の起点とするため、最低限の具体性と低情報量語の排除が必要)
 
 const DOCS_URL =
-  "https://github.com/rasshii/textlint-rule-preset-ja-aifirst#含まれるルール";
+  "https://github.com/rashi1104/textlint-rule-preset-ja-aifirst#含まれるルール";
 
 const DEFAULT_MIN_LENGTH = 4;
 // preset 側では default 空。利用者が自プロジェクト固有の曖昧語を define する。

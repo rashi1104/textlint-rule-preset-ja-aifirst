@@ -1,7 +1,7 @@
 # textlint-rule-preset-ja-aifirst
 
 [![npm version](https://img.shields.io/npm/v/textlint-rule-preset-ja-aifirst.svg)](https://www.npmjs.com/package/textlint-rule-preset-ja-aifirst)
-[![Test](https://github.com/rasshii/textlint-rule-preset-ja-aifirst/actions/workflows/test.yml/badge.svg)](https://github.com/rasshii/textlint-rule-preset-ja-aifirst/actions/workflows/test.yml)
+[![Test](https://github.com/rashi1104/textlint-rule-preset-ja-aifirst/actions/workflows/test.yml/badge.svg)](https://github.com/rashi1104/textlint-rule-preset-ja-aifirst/actions/workflows/test.yml)
 [![License: ISC](https://img.shields.io/npm/l/textlint-rule-preset-ja-aifirst.svg)](./LICENSE)
 [![Node.js](https://img.shields.io/node/v/textlint-rule-preset-ja-aifirst.svg)](./package.json)
 
@@ -133,13 +133,13 @@ echo "npx lint-staged" > .husky/pre-commit
 ## インストール (利用側)
 
 ```sh
-npm install --save-dev textlint github:rasshii/textlint-rule-preset-ja-aifirst
+npm install --save-dev textlint github:rashi1104/textlint-rule-preset-ja-aifirst
 ```
 
 特定バージョンに固定したい場合:
 
 ```sh
-npm install --save-dev textlint github:rasshii/textlint-rule-preset-ja-aifirst#v1.1.0
+npm install --save-dev textlint github:rashi1104/textlint-rule-preset-ja-aifirst#v1.1.0
 ```
 
 ## 使い方 (`.textlintrc.json`)
@@ -325,7 +325,7 @@ rules:
 ## 開発 (このリポを直接編集する場合)
 
 ```sh
-git clone https://github.com/rasshii/textlint-rule-preset-ja-aifirst.git
+git clone https://github.com/rashi1104/textlint-rule-preset-ja-aifirst.git
 cd textlint-rule-preset-ja-aifirst
 npm install
 npm test               # test/ok/ で false positive 検証 + test/ng/ でエラー検出を保証

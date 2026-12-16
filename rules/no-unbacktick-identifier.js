@@ -3,7 +3,7 @@
 // バッククォートで囲むことで AI が識別子を完全一致 grep できる
 
 const DOCS_URL =
-  "https://github.com/rasshii/textlint-rule-preset-ja-aifirst#含まれるルール";
+  "https://github.com/rashi1104/textlint-rule-preset-ja-aifirst#含まれるルール";
 
 const DEFAULT_PATTERNS = [
   { source: "\\b(?:npm|npx|yarn|pnpm)\\s+\\w[\\w-]*", flags: "g", label: "コマンド" },

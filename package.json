@@ -23,7 +23,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/rasshii/textlint-rule-preset-ja-aifirst.git"
+    "url": "git+https://github.com/rashi1104/textlint-rule-preset-ja-aifirst.git"
   },
   "keywords": [
     "textlintrule",
@@ -45,9 +45,9 @@
   "author": "rashi",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/rasshii/textlint-rule-preset-ja-aifirst/issues"
+    "url": "https://github.com/rashi1104/textlint-rule-preset-ja-aifirst/issues"
   },
-  "homepage": "https://github.com/rasshii/textlint-rule-preset-ja-aifirst#readme",
+  "homepage": "https://github.com/rashi1104/textlint-rule-preset-ja-aifirst#readme",
   "engines": {
     "node": ">=18.14.0"
   },
